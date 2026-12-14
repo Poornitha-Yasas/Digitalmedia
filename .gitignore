@@ -1,0 +1,14 @@
+# OS artifacts
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+.Spotlight-V100
+.Trashes
+
+# Tooling & dependencies
+node_modules/
+.vercel/
+.env
+.env.local
+*.log

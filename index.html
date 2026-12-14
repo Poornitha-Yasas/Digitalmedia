@@ -6,429 +6,895 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- 
-    - primary meta tags
-  -->
-  <title>Digitalmedia - We Take Care of Your Brand</title>
-  <meta name="title" content="Digitalmedia - We Take Care of Your Brand">
-  <meta name="description" content="This is a digital marketing agency html template made by poornithayasas">
+  <title>Digitalmedia — Creative &amp; Growth Digital Agency</title>
+  <meta name="title" content="Digitalmedia — Creative &amp; Growth Digital Agency">
+  <meta name="description" content="Digitalmedia is an editorial creative and performance digital agency crafting category-defining brand identities, high-converting products, and immersive digital experiences.">
+  <meta name="author" content="Poornitha Yasas">
 
-  <!-- 
-    - favicon
-  -->
-  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
 
-  <!-- 
-    - google font
-  -->
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 
-  <!-- 
-    - custom css
-  -->
+  <!-- Stylesheet -->
   <link rel="stylesheet" href="./assets/css/style.css">
-
-  <!-- 
-    - preload images
-  -->
-
 </head>
 
 <body>
 
-  <!-- 
-    - #HEADER
-  -->
+  <!-- Skip to Content -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <header class="header">
-    <div class="container">
+  <!-- #HEADER -->
+  <header class="header" data-header>
+    <div class="container header-inner">
 
-      <a href="#" class="logo">
-        <img src="./assets/images/logo.svg" width="205" height="40" alt="Digitalmedia home">
+      <a href="#top" class="logo" aria-label="Digitalmedia Home">
+        <img src="./assets/images/logo.svg" width="185" height="36" alt="Digitalmedia">
       </a>
 
-      <nav class="navbar" data-navbar>
+      <nav class="navbar" data-navbar aria-label="Primary Navigation">
         <ul class="navbar-list">
-
-          <li>
-            <a href="#" class="navbar-link">How it Works</a>
-          </li>
-
-          <li>
-            <a href="#" class="navbar-link">Our Work</a>
-          </li>
-
-          <li>
-            <a href="#" class="navbar-link">Pricing</a>
-          </li>
-
-          <li>
-            <a href="#" class="navbar-link">About Us</a>
-          </li>
-
+          <li><a href="#process" class="navbar-link" data-nav-link>How It Works</a></li>
+          <li><a href="#work" class="navbar-link" data-nav-link>Our Work</a></li>
+          <li><a href="#pricing" class="navbar-link" data-nav-link>Pricing</a></li>
+          <li><a href="#about" class="navbar-link" data-nav-link>About Us</a></li>
         </ul>
+
+        <div class="navbar-mobile-actions">
+          <button type="button" class="btn btn-primary w-100" data-open-inquiry>
+            Try It Now
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
       </nav>
 
-      <a href="#" class="btn btn-secondary">Try it Now</a>
+      <div class="header-actions">
+        <button type="button" class="saved-briefs-btn" data-open-saved-inquiries aria-label="View saved project inquiries" hidden>
+          <span class="saved-dot" aria-hidden="true"></span>
+          <span>Briefs</span>
+          <span class="saved-count" data-saved-count>0</span>
+        </button>
 
-      <button class="nav-open-btn" aria-label="toggle menu" data-nav-toggle-btn>
-        <ion-icon name="menu-outline" aria-hidden="true" class="menu-icon"></ion-icon>
-        <ion-icon name="close-outline" aria-hidden="true" class="close-icon"></ion-icon>
-      </button>
+        <button type="button" class="btn btn-secondary header-cta" data-open-inquiry>
+          Try It Now
+        </button>
+
+        <button type="button" class="nav-open-btn" aria-label="Toggle navigation menu" aria-expanded="false" data-nav-toggle-btn>
+          <svg class="menu-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7H20M4 12H20M10 17H20" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+          <svg class="close-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
 
       <div class="overlay" data-overlay></div>
-
     </div>
   </header>
 
+  <main id="main-content">
+    <article id="top">
 
-
-
-
-  <main>
-    <article>
-
-      <!-- 
-        - #HERO
-      -->
-
-      <section class="section hero" aria-label="hero">
+      <!-- #HERO -->
+      <section class="section hero" aria-label="Hero">
+        <div class="hero-ambient" aria-hidden="true"></div>
         <div class="container">
 
-          <div class="hero-content">
+          <div class="hero-grid">
+            <div class="hero-content reveal">
+              <div class="eyebrow-pill">
+                <span class="status-pulse" aria-hidden="true"></span>
+                <span>Creative &amp; Performance Studio · Booking Q2</span>
+              </div>
 
-            <h1 class="h1 title hero-title">We Take Care of Your Brand</h1>
+              <h1 class="h1 title hero-title">
+                We Take Care of <span class="text-gradient">Your Brand</span>
+              </h1>
 
-            <p class="hero-text">
-              Use this section to describe your company and the products you offer. You could share your company’s story
-              and details about why you are in business.
+              <p class="hero-text">
+                From category-defining product design to high-velocity growth campaigns, we partner with ambitious teams to turn attention into compounding revenue.
+              </p>
+
+              <form class="hero-form" data-hero-form novalidate>
+                <div class="input-wrapper">
+                  <label for="hero-email" class="sr-only">Work email address</label>
+                  <input
+                    id="hero-email"
+                    type="email"
+                    name="email_address"
+                    placeholder="Enter your work email..."
+                    autocomplete="email"
+                    required
+                    class="input-field"
+                  >
+                  <button type="submit" class="btn btn-primary">
+                    <span>Let's Talk</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </button>
+                </div>
+                <p class="form-hint" data-hero-feedback role="status" aria-live="polite">
+                  Average response under 4 hours · Zero obligation strategy call
+                </p>
+              </form>
+
+              <div class="hero-trust">
+                <span class="trust-label">Trusted by teams across</span>
+                <div class="trust-tags">
+                  <span>FinTech</span>
+                  <span>SaaS</span>
+                  <span>D2C Retail</span>
+                  <span>Spatial Web</span>
+                </div>
+              </div>
+            </div>
+
+            <figure class="hero-banner reveal">
+              <div class="hero-visual-stage">
+                <img
+                  src="./assets/images/hero-banner.png"
+                  width="835"
+                  height="960"
+                  alt="Creative strategist announcing a brand launch with a megaphone"
+                  class="hero-main-img"
+                  data-parallax
+                  data-parallax-speed="12"
+                >
+
+                <img
+                  src="./assets/images/hero-icon-1.svg"
+                  width="86"
+                  height="86"
+                  alt="YouTube video growth campaigns"
+                  class="shape shape-1"
+                  data-parallax
+                  data-parallax-speed="22"
+                >
+
+                <img
+                  src="./assets/images/hero-icon-2.svg"
+                  width="96"
+                  height="96"
+                  alt="Social media brand amplification"
+                  class="shape shape-2"
+                  data-parallax
+                  data-parallax-speed="30"
+                >
+
+                <img
+                  src="./assets/images/hero-icon-3.svg"
+                  width="112"
+                  height="112"
+                  alt="Instagram visual storytelling"
+                  class="shape shape-3"
+                  data-parallax
+                  data-parallax-speed="38"
+                >
+
+                <div class="floating-kpi" data-parallax data-parallax-speed="16">
+                  <span class="kpi-badge">+214%</span>
+                  <div class="kpi-copy">
+                    <strong>Avg. Campaign Lift</strong>
+                    <span>Verified Q1 Client Benchmarks</span>
+                  </div>
+                </div>
+              </div>
+            </figure>
+          </div>
+
+          <!-- Animated Agency Metrics Bar -->
+          <div class="metrics-bar reveal" aria-label="Agency impact metrics">
+            <div class="metric-item">
+              <span class="metric-value" data-counter data-target="140" data-suffix="+">0+</span>
+              <span class="metric-label">Brands Scaled Globally</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value" data-counter data-target="48" data-prefix="$" data-suffix="M+">$0M+</span>
+              <span class="metric-label">Client Revenue Driven</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value" data-counter data-target="3.8" data-decimals="1" data-suffix="x">0x</span>
+              <span class="metric-label">Average Paid ROAS</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value" data-counter data-target="98" data-suffix="%">0%</span>
+              <span class="metric-label">Long-Term Retention</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- #PROCESS -->
+      <section class="section process" id="process" aria-labelledby="process-label">
+        <div class="process-ambient" aria-hidden="true"></div>
+        <div class="container">
+
+          <div class="section-header text-center reveal">
+            <span class="section-eyebrow">01 / Our Methodology</span>
+            <h2 class="h2 title section-title" id="process-label">How It Works</h2>
+            <p class="section-text">
+              A disciplined four-stage creative sprint built to eliminate guesswork, protect your budget, and compound measurable brand performance.
             </p>
+          </div>
 
-            <div class="input-wrapper">
+          <div class="process-wrapper">
 
-              <input type="email" name="email_address" placeholder="Enter Your Email" class="input-field">
+            <div class="process-visual reveal">
+              <figure class="process-banner">
+                <img
+                  src="./assets/images/process-banner.png"
+                  width="734"
+                  height="854"
+                  loading="lazy"
+                  alt="Digitalmedia creative director presenting strategy steps"
+                  class="w-100"
+                >
+              </figure>
 
-              <button type="submit" class="btn btn-primary">Let's Talk</button>
+              <div class="process-spotlight" data-process-spotlight aria-live="polite">
+                <div class="spotlight-top">
+                  <span class="spotlight-step" data-spotlight-step>STEP 01 · WEEK 1</span>
+                  <span class="spotlight-metric" data-spotlight-metric>94% Alignment Score</span>
+                </div>
+                <h3 class="spotlight-title" data-spotlight-title>Ideation &amp; Brand Positioning</h3>
+                <p class="spotlight-desc" data-spotlight-desc>
+                  Deep audience research, competitor teardowns, and creative territory mapping that give your brand an unmistakable point of view.
+                </p>
+                <ul class="spotlight-deliverables" data-spotlight-deliverables>
+                  <li>Market &amp; Audience Dossier</li>
+                  <li>Messaging &amp; Positioning Matrix</li>
+                  <li>Creative Direction Moodboards</li>
+                </ul>
+              </div>
+            </div>
 
+            <div class="process-steps-panel reveal">
+              <div class="process-grid" role="tablist" aria-label="Agency workflow phases">
+
+                <button
+                  type="button"
+                  class="process-card active"
+                  role="tab"
+                  aria-selected="true"
+                  data-process-tab="ideation"
+                >
+                  <div class="process-card-head">
+                    <img src="./assets/images/process-icon-1.svg" width="56" height="56" loading="lazy" alt="" class="item-icon">
+                    <span class="step-index">01</span>
+                  </div>
+                  <h3 class="h3 title item-title">Ideation</h3>
+                  <p class="item-text">
+                    Audience insights, positioning workshops, and high-concept creative territories tailored to your market.
+                  </p>
+                  <span class="step-cue">Explore phase →</span>
+                </button>
+
+                <button
+                  type="button"
+                  class="process-card"
+                  role="tab"
+                  aria-selected="false"
+                  data-process-tab="budget"
+                >
+                  <div class="process-card-head">
+                    <img src="./assets/images/process-icon-2.svg" width="56" height="56" loading="lazy" alt="" class="item-icon">
+                    <span class="step-index">02</span>
+                  </div>
+                  <h3 class="h3 title item-title">Budget</h3>
+                  <p class="item-text">
+                    Transparent channel allocation and milestone-based forecasting so every dollar works harder.
+                  </p>
+                  <span class="step-cue">Explore phase →</span>
+                </button>
+
+                <button
+                  type="button"
+                  class="process-card"
+                  role="tab"
+                  aria-selected="false"
+                  data-process-tab="performance"
+                >
+                  <div class="process-card-head">
+                    <img src="./assets/images/process-icon-3.svg" width="56" height="56" loading="lazy" alt="" class="item-icon">
+                    <span class="step-index">03</span>
+                  </div>
+                  <h3 class="h3 title item-title">Performance</h3>
+                  <p class="item-text">
+                    Live attribution dashboards, conversion experiments, and weekly optimization loops driven by real data.
+                  </p>
+                  <span class="step-cue">Explore phase →</span>
+                </button>
+
+                <button
+                  type="button"
+                  class="process-card"
+                  role="tab"
+                  aria-selected="false"
+                  data-process-tab="speed"
+                >
+                  <div class="process-card-head">
+                    <img src="./assets/images/process-icon-4.svg" width="56" height="56" loading="lazy" alt="" class="item-icon">
+                    <span class="step-index">04</span>
+                  </div>
+                  <h3 class="h3 title item-title">Speed</h3>
+                  <p class="item-text">
+                    Senior design-and-engineering pods shipping production campaigns and interfaces in days, not quarters.
+                  </p>
+                  <span class="step-cue">Explore phase →</span>
+                </button>
+
+              </div>
             </div>
 
           </div>
-
-          <figure class="hero-banner">
-
-            <img src="./assets/images/hero-banner.png" width="835" height="960" alt="hero banner" class="w-100"
-              data-parallax data-parallax-speed="10">
-
-            <img src="./assets/images/hero-icon-1.png" width="100" height="100" alt="YouTube" class="shape shape-1"
-              data-parallax data-parallax-speed="15">
-
-            <img src="./assets/images/hero-icon-2.png" width="120" height="120" alt="Twitter" class="shape shape-2"
-              data-parallax data-parallax-speed="25">
-
-            <img src="./assets/images/hero-icon-3.png" width="150" height="150" alt="Instagram" class="shape shape-3"
-              data-parallax data-parallax-speed="40">
-
-          </figure>
-
         </div>
       </section>
 
-
-
-
-
-      <!-- 
-        - #PROCESS
-      -->
-
-      <section class="section process text-center" aria-labelledby="process-label">
+      <!-- #WORK -->
+      <section class="section works" id="work" aria-labelledby="works-label">
         <div class="container">
 
-          <h2 class="h2 title section-title" id="process-label">How It Works</h2>
-
-          <p class="section-text">
-            Use this section to describe your company and the products you offer. You could share your company’s story
-            and details about why you are in business.
-          </p>
-
-          <div class="wrapper">
-
-            <figure class="process-banner">
-              <img src="./assets/images/process-banner.png" width="734" height="854" loading="lazy" alt="process banner"
-                class="w-100">
-            </figure>
-
-            <ul class="grid-list">
-
-              <li class="process-item">
-                <img src="./assets/images/process-icon-1.png" width="60" height="60" loading="lazy" alt=""
-                  class="item-icon">
-
-                <h3 class="h3 title item-title">Ideation</h3>
-
-                <p class="item-text">
-                  Use this section to describe your company and the products you offer. You could share your company’s
-                </p>
-              </li>
-
-              <li class="process-item">
-                <img src="./assets/images/process-icon-2.png" width="60" height="60" loading="lazy" alt=""
-                  class="item-icon">
-
-                <h3 class="h3 title item-title">Budget</h3>
-
-                <p class="item-text">
-                  Use this section to describe your company and the products you offer. You could share your company’s
-                </p>
-              </li>
-
-              <li class="process-item">
-                <img src="./assets/images/process-icon-3.png" width="60" height="60" loading="lazy" alt=""
-                  class="item-icon">
-
-                <h3 class="h3 title item-title">Performance</h3>
-
-                <p class="item-text">
-                  Use this section to describe your company and the products you offer. You could share your company’s
-                </p>
-              </li>
-
-              <li class="process-item">
-                <img src="./assets/images/process-icon-4.png" width="60" height="60" loading="lazy" alt=""
-                  class="item-icon">
-
-                <h3 class="h3 title item-title">Speed</h3>
-
-                <p class="item-text">
-                  Use this section to describe your company and the products you offer. You could share your company’s
-                </p>
-              </li>
-
-            </ul>
-
+          <div class="works-header reveal">
+            <div>
+              <span class="section-eyebrow">02 / Selected Case Studies</span>
+              <h2 class="h2 title section-title" id="works-label">Our Work</h2>
+            </div>
+            <p class="works-intro">
+              Explore flagship launches across commerce, mobile engineering, and spatial brand experiences. Select any project to inspect metrics, deliverables, and interactive previews.
+            </p>
           </div>
 
-        </div>
-      </section>
+          <div class="filter-bar reveal" role="group" aria-label="Filter case studies by category">
+            <button type="button" class="filter-pill active" data-filter="all">
+              All Work <span class="pill-count">3</span>
+            </button>
+            <button type="button" class="filter-pill" data-filter="product-design">
+              Product Design <span class="pill-count">1</span>
+            </button>
+            <button type="button" class="filter-pill" data-filter="app-development">
+              App Development <span class="pill-count">1</span>
+            </button>
+            <button type="button" class="filter-pill" data-filter="immersive-vr">
+              Immersive &amp; VR <span class="pill-count">1</span>
+            </button>
+            <button type="button" class="filter-pill" data-filter="brand-growth">
+              Brand Growth <span class="pill-count">2</span>
+            </button>
+          </div>
 
+          <ul class="works-grid" data-works-grid>
 
-
-
-
-      <!-- 
-        - #WORK
-      -->
-
-      <section class="section works text-center" aria-labelledby="works-label">
-        <div class="container">
-
-          <h2 class="h2 title section-title">Our Work</h2>
-
-          <p class="section-text">
-            Use this section to describe your company and the products you offer. You could share your company’s story
-            and details about why you are in business.
-          </p>
-
-          <ul class="grid-list">
-
-            <li>
-              <div class="work-card">
-
+            <li class="work-item reveal" data-categories="product-design brand-growth">
+              <article class="work-card" data-open-case="kova-commerce" tabindex="0" role="button" aria-label="Open Kova Commerce Product Design case study">
                 <figure class="card-banner img-holder" style="--width: 580; --height: 620;">
-                  <img src="./assets/images/work-1.jpg" width="580" height="620" loading="lazy" alt="Product Design"
-                    class="img-cover">
+                  <img src="./assets/images/work-1.jpg" width="580" height="620" loading="lazy" alt="Kova Commerce Product Design showcase" class="img-cover">
+                  <div class="card-overlay-badges">
+                    <span class="work-tag">Product Design</span>
+                    <span class="work-metric-pill">+68% Checkout Lift</span>
+                  </div>
                 </figure>
 
-                <h3 class="h3 title">
-                  <a href="#" class="card-title">Product Design</a>
-                </h3>
-
-                <p class="card-text">Use this section to describe your work</p>
-
-              </div>
+                <div class="card-body">
+                  <div class="card-meta">
+                    <span>Kova Commerce</span>
+                    <span>2025 · 6 Weeks</span>
+                  </div>
+                  <h3 class="h3 title card-title">Reimagining Frictionless D2C Checkout</h3>
+                  <p class="card-text">
+                    End-to-end design system, modular storefront architecture, and one-tap cart recovery built for a fast-scaling retail brand.
+                  </p>
+                  <span class="card-cta">
+                    Inspect Case Study
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                </div>
+              </article>
             </li>
 
-            <li>
-              <div class="work-card">
-
+            <li class="work-item reveal" data-categories="app-development brand-growth">
+              <article class="work-card" data-open-case="pulsepay-app" tabindex="0" role="button" aria-label="Open PulsePay App Development case study">
                 <figure class="card-banner img-holder" style="--width: 580; --height: 620;">
-                  <img src="./assets/images/work-2.jpg" width="580" height="620" loading="lazy" alt="App Development"
-                    class="img-cover">
+                  <img src="./assets/images/work-2.jpg" width="580" height="620" loading="lazy" alt="PulsePay Mobile App Engineering showcase" class="img-cover">
+                  <div class="card-overlay-badges">
+                    <span class="work-tag">App Development</span>
+                    <span class="work-metric-pill">99.98% Crash-Free</span>
+                  </div>
                 </figure>
 
-                <h3 class="h3 title">
-                  <a href="#" class="card-title">App Development</a>
-                </h3>
-
-                <p class="card-text">Use this section to describe your work</p>
-
-              </div>
+                <div class="card-body">
+                  <div class="card-meta">
+                    <span>PulsePay Mobile</span>
+                    <span>2025 · 10 Weeks</span>
+                  </div>
+                  <h3 class="h3 title card-title">Zero-Friction Mobile Banking Overhaul</h3>
+                  <p class="card-text">
+                    Rebuilt legacy error-prone mobile flows into a resilient, sub-second FinTech experience that cut drop-offs by 54%.
+                  </p>
+                  <span class="card-cta">
+                    Inspect Case Study
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                </div>
+              </article>
             </li>
 
-            <li>
-              <div class="work-card">
-
+            <li class="work-item reveal" data-categories="immersive-vr">
+              <article class="work-card" data-open-case="aether-vr" tabindex="0" role="button" aria-label="Open Aether Labs Virtual Reality case study">
                 <figure class="card-banner img-holder" style="--width: 580; --height: 620;">
-                  <img src="./assets/images/work-3.jpg" width="580" height="620" loading="lazy" alt="Virtual Reality"
-                    class="img-cover">
+                  <img src="./assets/images/work-3.jpg" width="580" height="620" loading="lazy" alt="Aether Labs Virtual Reality showroom showcase" class="img-cover">
+                  <div class="card-overlay-badges">
+                    <span class="work-tag">Immersive &amp; VR</span>
+                    <span class="work-metric-pill">4.6x Session Time</span>
+                  </div>
                 </figure>
 
-                <h3 class="h3 title">
-                  <a href="#" class="card-title">Virtual Reality</a>
-                </h3>
-
-                <p class="card-text">Use this section to describe your work</p>
-
-              </div>
+                <div class="card-body">
+                  <div class="card-meta">
+                    <span>Aether Spatial</span>
+                    <span>2026 · 8 Weeks</span>
+                  </div>
+                  <h3 class="h3 title card-title">Interactive Spatial Flagship Showroom</h3>
+                  <p class="card-text">
+                    Cross-device WebXR and headset showroom enabling global buyers to explore tactile 3D product drops in real time.
+                  </p>
+                  <span class="card-cta">
+                    Inspect Case Study
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                </div>
+              </article>
             </li>
 
           </ul>
 
-          <a href="#" class="btn btn-primary">See More</a>
+          <div class="works-footer text-center reveal">
+            <button type="button" class="btn btn-primary" data-open-inquiry>
+              Start Your Case Study
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
 
+        </div>
+      </section>
+
+      <!-- #PRICING -->
+      <section class="section pricing" id="pricing" aria-labelledby="pricing-label">
+        <div class="container">
+
+          <div class="section-header text-center reveal">
+            <span class="section-eyebrow">03 / Transparent Engagements</span>
+            <h2 class="h2 title section-title" id="pricing-label">Flexible Pricing</h2>
+            <p class="section-text">
+              Choose a focused sprint to ship fast or partner on a dedicated monthly growth retainer with built-in creative and engineering velocity.
+            </p>
+
+            <div class="billing-toggle" role="group" aria-label="Billing model">
+              <button type="button" class="billing-btn active" data-billing="sprint" aria-pressed="true">
+                Project Sprint
+              </button>
+              <button type="button" class="billing-btn" data-billing="retainer" aria-pressed="false">
+                Monthly Retainer <span class="save-badge">Save 20%</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="pricing-grid">
+
+            <article class="pricing-card reveal">
+              <div class="pricing-top">
+                <span class="plan-tag">For Seed &amp; Launch Teams</span>
+                <h3 class="h3 title plan-name">Launchpad</h3>
+                <p class="plan-desc">Brand identity, high-converting landing system, and paid launch toolkit.</p>
+              </div>
+              <div class="plan-price">
+                <span class="price-amount" data-price-sprint="$8,500" data-price-retainer="$6,800">$8,500</span>
+                <span class="price-period" data-period-sprint="/ 4-week sprint" data-period-retainer="/ month">/ 4-week sprint</span>
+              </div>
+              <ul class="plan-features">
+                <li>Brand positioning &amp; visual identity kit</li>
+                <li>Conversion-engineered landing page</li>
+                <li>Ad creative pack (12 static + motion)</li>
+                <li>Analytics &amp; pixel instrumentation</li>
+              </ul>
+              <button type="button" class="btn btn-outline w-100" data-select-plan="Launchpad" data-select-budget="$5k–$15k" data-select-service="Brand Strategy">
+                Choose Launchpad
+              </button>
+            </article>
+
+            <article class="pricing-card featured reveal">
+              <div class="popular-ribbon">Most Popular</div>
+              <div class="pricing-top">
+                <span class="plan-tag">For Scaling Digital Brands</span>
+                <h3 class="h3 title plan-name">Growth Studio</h3>
+                <p class="plan-desc">Full-stack product design, campaign execution, and weekly CRO sprints.</p>
+              </div>
+              <div class="plan-price">
+                <span class="price-amount" data-price-sprint="$19,000" data-price-retainer="$15,200">$19,000</span>
+                <span class="price-period" data-period-sprint="/ 6-week sprint" data-period-retainer="/ month">/ 6-week sprint</span>
+              </div>
+              <ul class="plan-features">
+                <li>Dedicated Design + Engineering pod</li>
+                <li>Full product UX &amp; interactive design system</li>
+                <li>Multi-channel paid growth &amp; creative testing</li>
+                <li>Weekly KPI reviews &amp; live attribution board</li>
+              </ul>
+              <button type="button" class="btn btn-primary w-100" data-select-plan="Growth Studio" data-select-budget="$15k–$35k" data-select-service="Product Design">
+                Choose Growth Studio
+              </button>
+            </article>
+
+            <article class="pricing-card reveal">
+              <div class="pricing-top">
+                <span class="plan-tag">For Enterprise &amp; Spatial Launches</span>
+                <h3 class="h3 title plan-name">Enterprise Scale</h3>
+                <p class="plan-desc">Custom web/mobile apps, immersive 3D/VR experiences, and global rollouts.</p>
+              </div>
+              <div class="plan-price">
+                <span class="price-amount" data-price-sprint="$42,000" data-price-retainer="$33,600">$42,000</span>
+                <span class="price-period" data-period-sprint="/ 10-week program" data-period-retainer="/ month">/ 10-week program</span>
+              </div>
+              <ul class="plan-features">
+                <li>Custom mobile/web &amp; spatial VR engineering</li>
+                <li>Dedicated Creative Director &amp; Tech Lead</li>
+                <li>Global campaign localization &amp; QA</li>
+                <li>Priority Slack channel &amp; SLA support</li>
+              </ul>
+              <button type="button" class="btn btn-outline w-100" data-select-plan="Enterprise Scale" data-select-budget="$35k–$75k" data-select-service="App Development">
+                Choose Enterprise
+              </button>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- #ABOUT & CTA -->
+      <section class="section about" id="about" aria-labelledby="about-label">
+        <div class="container">
+          <div class="about-grid">
+
+            <div class="about-content reveal">
+              <span class="section-eyebrow">04 / About Digitalmedia</span>
+              <h2 class="h2 title section-title" id="about-label">
+                Senior Craft. Startup Tempo. Measurable Outcomes.
+              </h2>
+              <p class="about-text">
+                Founded in Colombo and partnering with founders worldwide, Digitalmedia bridges the gap between editorial design studios and performance growth teams. No bloated account layers — you work directly with the strategists, designers, and engineers building your brand.
+              </p>
+
+              <div class="pillars-grid">
+                <div class="pillar-card">
+                  <strong>Editorial Taste</strong>
+                  <p>Visual systems that stand apart in crowded feeds and earn organic authority.</p>
+                </div>
+                <div class="pillar-card">
+                  <strong>Full-Funnel Rigor</strong>
+                  <p>Every layout, headline, and interaction is instrumented for real business lift.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="cta-panel reveal">
+              <span class="cta-kicker">Ready to launch?</span>
+              <h3 class="h2 title cta-title">Let's build something your audience can't scroll past.</h3>
+              <p class="cta-desc">
+                Share your goals, timeline, and budget in 60 seconds. We'll reply with a tailored roadmap and sprint estimate.
+              </p>
+              <div class="cta-actions">
+                <button type="button" class="btn btn-primary" data-open-inquiry>
+                  Start a Project Brief
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+                <a href="#work" class="btn btn-ghost">Explore Case Studies</a>
+              </div>
+            </div>
+
+          </div>
         </div>
       </section>
 
     </article>
   </main>
 
-
-
-
-
-  <!-- 
-    - #FOOTER
-  -->
-
+  <!-- #FOOTER -->
   <footer class="footer">
-    <div class="section footer-top">
-      <div class="container">
+    <div class="footer-top">
+      <div class="container footer-grid">
 
         <div class="footer-brand">
-
-          <a href="#" class="logo">
-            <img src="./assets/images/logo.svg" width="205" height="40" loading="lazy" alt="Digitalmedia home">
+          <a href="#top" class="logo" aria-label="Digitalmedia Home">
+            <img src="./assets/images/logo.svg" width="185" height="36" loading="lazy" alt="Digitalmedia">
           </a>
 
-          <address class="footer-text">
+          <p class="footer-tagline">
+            Editorial brand design, product engineering, and high-ROAS growth campaigns for modern digital companies.
+          </p>
+
+          <address class="footer-address">
             Piliyandala, Colombo, Sri Lanka
           </address>
 
-          <ul class="social-list">
-
+          <ul class="social-list" aria-label="Social Media">
             <li>
-              <a href="#" class="social-link">
-                <ion-icon name="logo-instagram"></ion-icon>
+              <a href="https://github.com/Poornitha-Yasas" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                </svg>
               </a>
             </li>
-
             <li>
-              <a href="#" class="social-link">
-                <ion-icon name="logo-twitter"></ion-icon>
+              <a href="#work" class="social-link" aria-label="Instagram showcase">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                  <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                </svg>
               </a>
             </li>
-
             <li>
-              <a href="#" class="social-link">
-                <ion-icon name="logo-facebook"></ion-icon>
+              <a href="#about" class="social-link" aria-label="X / Twitter">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                </svg>
               </a>
             </li>
-
           </ul>
 
-          <a href="#" class="btn btn-primary">Contact Us</a>
-
+          <button type="button" class="btn btn-primary" data-open-inquiry>
+            Contact Us
+          </button>
         </div>
 
-        <ul class="footer-list">
+        <div class="footer-links-group">
+          <div class="footer-col">
+            <h3 class="footer-col-title">Agency</h3>
+            <ul class="footer-list">
+              <li><a href="#process" class="footer-link">How It Works</a></li>
+              <li><a href="#work" class="footer-link">Our Work</a></li>
+              <li><a href="#pricing" class="footer-link">Pricing &amp; Sprints</a></li>
+              <li><a href="#about" class="footer-link">About Us</a></li>
+            </ul>
+          </div>
 
-          <li>
-            <a href="#" class="footer-link">Work With Us</a>
-          </li>
+          <div class="footer-col">
+            <h3 class="footer-col-title">Capabilities</h3>
+            <ul class="footer-list">
+              <li><button type="button" class="footer-link" data-open-inquiry data-select-service="Brand Strategy">Brand Strategy</button></li>
+              <li><button type="button" class="footer-link" data-open-inquiry data-select-service="Product Design">Product Design</button></li>
+              <li><button type="button" class="footer-link" data-open-inquiry data-select-service="App Development">App Development</button></li>
+              <li><button type="button" class="footer-link" data-open-inquiry data-select-service="Virtual Reality / 3D">Spatial &amp; VR</button></li>
+            </ul>
+          </div>
 
-          <li>
-            <a href="#" class="footer-link">Advertise With Us</a>
-          </li>
-
-          <li>
-            <a href="#" class="footer-link">Support Us</a>
-          </li>
-
-          <li>
-            <a href="#" class="footer-link">Business Advices</a>
-          </li>
-
-          <li>
-            <a href="#" class="footer-link">Private Coaching</a>
-          </li>
-
-          <li>
-            <a href="#" class="footer-link">Our Work</a>
-          </li>
-
-          <li>
-            <a href="#" class="footer-link">Our Commitment</a>
-          </li>
-
-          <li>
-            <a href="#" class="footer-link">Our Team</a>
-          </li>
-
-          <li>
-            <a href="#" class="footer-link">About Us</a>
-          </li>
-
-          <li>
-            <a href="#" class="footer-link">FAQs</a>
-          </li>
-
-          <li>
-            <a href="#" class="footer-link">Report a Bug</a>
-          </li>
-
-        </ul>
+          <div class="footer-col">
+            <h3 class="footer-col-title">Partner</h3>
+            <ul class="footer-list">
+              <li><button type="button" class="footer-link" data-open-inquiry>Work With Us</button></li>
+              <li><button type="button" class="footer-link" data-open-inquiry data-select-service="Performance Marketing">Advertise With Us</button></li>
+              <li><button type="button" class="footer-link" data-open-saved-inquiries>Saved Project Briefs</button></li>
+              <li><a href="https://github.com/Poornitha-Yasas" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub Portfolio</a></li>
+            </ul>
+          </div>
+        </div>
 
       </div>
     </div>
 
-    <div class="footer-bottom text-center">
-      <div class="container">
-
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
         <p class="copyright">
-          &copy; 2024 Digitalmedia, Inc. - Developed By <a href="https://www.youtube.com/@poornithayasas"
-            class="link">poornithayasas</a>
+          &copy; 2026 Digitalmedia. Crafted by
+          <a href="https://github.com/Poornitha-Yasas" target="_blank" rel="noopener noreferrer" class="link">Poornitha Yasas</a>
         </p>
 
         <ul class="footer-bottom-list">
-
-          <li>
-            <a href="#" class="footer-link">Terms of use</a>
-          </li>
-
-          <li>
-            <a href="#" class="footer-link">Privacy policy</a>
-          </li>
-
+          <li><a href="#about" class="footer-link">Terms of Use</a></li>
+          <li><a href="#about" class="footer-link">Privacy Policy</a></li>
         </ul>
-
       </div>
     </div>
   </footer>
 
-  <!-- 
-    - custom js link
-  -->
+  <!-- #CASE STUDY DETAIL MODAL -->
+  <div class="modal-backdrop" id="case-study-modal" role="dialog" aria-modal="true" aria-labelledby="case-modal-title" hidden>
+    <div class="modal-panel modal-panel-lg" data-modal-panel>
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow" data-case-category>Product Design</span>
+          <h2 class="h2 title modal-title" id="case-modal-title" data-case-title>Case Study Title</h2>
+        </div>
+        <button type="button" class="modal-close-btn" data-close-modal aria-label="Close case study modal">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body case-modal-body">
+        <div class="case-meta-strip">
+          <div>
+            <span class="meta-k">Client</span>
+            <strong class="meta-v" data-case-client>—</strong>
+          </div>
+          <div>
+            <span class="meta-k">Timeline</span>
+            <strong class="meta-v" data-case-timeline>—</strong>
+          </div>
+          <div>
+            <span class="meta-k">Lead Discipline</span>
+            <strong class="meta-v" data-case-service>—</strong>
+          </div>
+        </div>
+
+        <div class="case-kpi-grid" data-case-kpis></div>
+
+        <div class="case-content-split">
+          <div class="case-narrative">
+            <h3 class="case-subhead">The Challenge</h3>
+            <p data-case-challenge></p>
+
+            <h3 class="case-subhead">Our Solution</h3>
+            <p data-case-solution></p>
+
+            <h3 class="case-subhead">Key Deliverables</h3>
+            <ul class="case-deliverables" data-case-deliverables></ul>
+          </div>
+
+          <div class="case-preview-studio">
+            <div class="preview-toolbar">
+              <span class="preview-title">Interactive Preview</span>
+              <div class="preview-device-toggle" role="group" aria-label="Preview viewport">
+                <button type="button" class="device-btn active" data-preview-mode="desktop">Desktop</button>
+                <button type="button" class="device-btn" data-preview-mode="mobile">Mobile</button>
+              </div>
+            </div>
+
+            <div class="preview-stage" data-preview-stage>
+              <div class="preview-frame" data-preview-frame>
+                <div class="preview-chrome">
+                  <span></span><span></span><span></span>
+                  <code data-case-url>preview.digitalmedia.studio</code>
+                </div>
+                <div class="preview-viewport">
+                  <img src="./assets/images/work-1.jpg" alt="" class="preview-img" data-case-img>
+                  <div class="preview-caption-card">
+                    <span class="preview-pill" data-case-highlight-badge>Live Production Build</span>
+                    <strong data-case-highlight-text>Conversion-first architecture</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-ghost" data-close-modal>Close</button>
+        <button type="button" class="btn btn-primary" data-start-similar>
+          Start a Similar Project
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- #PROJECT INQUIRY MODAL -->
+  <div class="modal-backdrop" id="inquiry-modal" role="dialog" aria-modal="true" aria-labelledby="inquiry-modal-title" hidden>
+    <div class="modal-panel" data-modal-panel>
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow">Project Brief Studio</span>
+          <h2 class="h2 title modal-title" id="inquiry-modal-title">Let's Build Your Brand</h2>
+        </div>
+        <button type="button" class="modal-close-btn" data-close-modal aria-label="Close project inquiry modal">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-tabs" role="tablist" aria-label="Inquiry modal views">
+        <button type="button" class="modal-tab active" role="tab" aria-selected="true" data-inquiry-tab="new">
+          New Project Brief
+        </button>
+        <button type="button" class="modal-tab" role="tab" aria-selected="false" data-inquiry-tab="saved">
+          Saved Briefs (<span data-modal-saved-count>0</span>)
+        </button>
+      </div>
+
+      <!-- New Brief Form View -->
+      <form class="modal-body inquiry-form" data-inquiry-form novalidate>
+        <div class="form-group">
+          <span class="form-label">Services Needed <span class="required">*</span></span>
+          <div class="chip-grid" data-service-chips>
+            <button type="button" class="choice-chip" data-service="Brand Strategy">Brand Strategy</button>
+            <button type="button" class="choice-chip" data-service="Product Design">Product Design</button>
+            <button type="button" class="choice-chip" data-service="App Development">App Development</button>
+            <button type="button" class="choice-chip" data-service="Virtual Reality / 3D">Virtual Reality / 3D</button>
+            <button type="button" class="choice-chip" data-service="Performance Marketing">Performance Marketing</button>
+          </div>
+          <span class="field-error" data-error="services"></span>
+        </div>
+
+        <div class="form-group">
+          <span class="form-label">Estimated Budget <span class="required">*</span></span>
+          <div class="chip-grid budget-grid" data-budget-chips>
+            <button type="button" class="choice-chip" data-budget="$5k–$15k">$5k–$15k</button>
+            <button type="button" class="choice-chip" data-budget="$15k–$35k">$15k–$35k</button>
+            <button type="button" class="choice-chip" data-budget="$35k–$75k">$35k–$75k</button>
+            <button type="button" class="choice-chip" data-budget="$75k+">$75k+</button>
+          </div>
+          <span class="field-error" data-error="budget"></span>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="inquiry-name" class="form-label">Your Name <span class="required">*</span></label>
+            <input id="inquiry-name" name="name" type="text" class="modal-input" placeholder="Alex Perera" required>
+            <span class="field-error" data-error="name"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="inquiry-email" class="form-label">Work Email <span class="required">*</span></label>
+            <input id="inquiry-email" name="email" type="email" class="modal-input" placeholder="alex@company.com" required>
+            <span class="field-error" data-error="email"></span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="inquiry-company" class="form-label">Company / Brand</label>
+          <input id="inquiry-company" name="company" type="text" class="modal-input" placeholder="Kova Commerce (optional)">
+        </div>
+
+        <div class="form-group">
+          <label for="inquiry-brief" class="form-label">Project Goals &amp; Timeline <span class="required">*</span></label>
+          <textarea id="inquiry-brief" name="brief" rows="3" class="modal-input modal-textarea" placeholder="Tell us what you are launching, your target KPIs, and ideal timeline..." required></textarea>
+          <span class="field-error" data-error="brief"></span>
+        </div>
+
+        <div class="modal-footer modal-footer-inline">
+          <button type="button" class="btn btn-ghost" data-close-modal>Cancel</button>
+          <button type="submit" class="btn btn-primary">
+            Submit Project Brief
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+      </form>
+
+      <!-- Saved Briefs View -->
+      <div class="modal-body saved-inquiries-view" data-saved-view hidden>
+        <div class="saved-list" data-saved-list></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-region" data-toast-region aria-live="polite" aria-atomic="true"></div>
+
   <script src="./assets/js/script.js"></script>
-
-  <!-- 
-    - ionicon
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-
-
 </body>
 
 </html>

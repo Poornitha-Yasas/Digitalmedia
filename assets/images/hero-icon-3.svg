@@ -1,0 +1,25 @@
+<svg width="150" height="150" viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="igBg" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(36 126) rotate(-52) scale(148)">
+      <stop offset="0%" stop-color="#FFD644"/>
+      <stop offset="28%" stop-color="#FF7A33"/>
+      <stop offset="60%" stop-color="#E12B8A"/>
+      <stop offset="100%" stop-color="#7B2BFF"/>
+    </radialGradient>
+    <linearGradient id="igShine" x1="75" y1="10" x2="75" y2="75" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="igShadow" x="30" y="32" width="90" height="92" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#4A0A3B" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+  <rect x="10" y="10" width="130" height="130" rx="36" fill="url(#igBg)"/>
+  <rect x="11.5" y="11.5" width="127" height="127" rx="34.5" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="3"/>
+  <path d="M20 40C20 26.1929 31.1929 15 45 15H105C118.807 15 130 26.1929 130 40V52C95 66 55 66 20 52V40Z" fill="url(#igShine)"/>
+  <g filter="url(#igShadow)">
+    <rect x="40" y="40" width="70" height="70" rx="20" stroke="#FFFFFF" stroke-width="7.5"/>
+    <circle cx="75" cy="75" r="16.5" stroke="#FFFFFF" stroke-width="7.5"/>
+    <circle cx="95.5" cy="54.5" r="5" fill="#FFFFFF"/>
+  </g>
+</svg>
